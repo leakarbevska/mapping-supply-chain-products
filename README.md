@@ -15,6 +15,8 @@ The notebook implements a **Proportional Allocation Model** to estimate product-
 
 The core intuition: regions that specialize in exporting a product tend to also specialize in importing that product's inputs. The model formalizes this relationship to quantify the trade flows that link suppliers and producers across the globe.
 
+![The Proportional Allocation Model](model_goal.png)
+
 ---
 
 ## What's Included
